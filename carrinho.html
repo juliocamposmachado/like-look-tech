@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrinho — Like Look Tech</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><a class="logo" href="index.html">LIKE LOOK <span>TECH</span></a><nav><a href="index.html">Continuar comprando</a></nav></header>
+<main class="pagina">
+<h1 style="margin-bottom:18px">🛒 Seu carrinho</h1>
+<div id="itens">Carregando…</div>
+<div id="resumo"></div>
+<div id="checkout">
+<h2 style="margin:22px 0 10px">Seus dados para entrega</h2>
+<form onsubmit="finalizar(event)">
+<label>Nome completo</label><input id="nome" required autocomplete="name">
+<label>E-mail</label><input id="email" type="email" required autocomplete="email">
+<label>WhatsApp (com DDD)</label><input id="whatsapp" required autocomplete="tel" placeholder="(11) 99999-9999">
+<label>Endereço completo (rua, número, bairro, cidade, UF, CEP)</label><textarea id="endereco" required rows="3"></textarea>
+<button class="btn" id="btn-pagar" type="submit" style="font-size:18px;padding:16px">PAGAR COM PIX</button>
+<p style="color:var(--suave);font-size:13px;margin-top:10px">Pagamento processado pelo Mercado Pago. Seus dados são usados só para entregar seu pedido.</p>
+</form>
+</div>
+</main>
+<footer><p><strong>Like Look Tech</strong> — Like Look Solutions, desde 1994 · Site criado por Julio Cesar Campos Machado</p></footer>
+<script src="loja.js"></script><script>renderCarrinho();</script>
+</body></html>
